@@ -5,7 +5,7 @@ Welcome to my space! I’m an aspiring web developer with a passion for crafting
 - **HTML**
 - **CSS**
 - **JavaScript**
-- **MERN Stack** (MongoDB, Express.js, React, Node.js)
+- **MERN Stack** (SQL, Express.js, React, Node.js)
 
 ---
 
