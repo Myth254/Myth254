@@ -24,7 +24,7 @@ Welcome to my space! I’m an aspiring web developer with a passion for crafting
 
 - **Frontend:** HTML5 | CSS3 | JavaScript (ES6+) | React
 - **Backend:** Node.js | Express.js
-- **Database:** MongoDB
+- **Database:** PostgreSQL
 - **Other:** Git & GitHub | Responsive Design | RESTful APIs
 
 ---
